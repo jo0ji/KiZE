@@ -109,7 +109,28 @@
         
         <section id="outcome3" class="section-container">
             <h2>Describe how core AI techniques such as search and adversarial reasoning are used to model intelligent behavior.</h2>
-            
+                <!-- Informed Search (A*) -->
+                <div style="margin-bottom: 3rem;">
+                    <h3 style="color: #ffffff; margin-bottom: 1.2rem; font-size: 1.4rem; font-weight: 400;">Informed Search (A*) in Battlefield Simulations</h3>
+    
+                    <p style="margin-bottom: 0;">
+                        In a war simulation like the manga Kingdom, an AI commander uses A* search to find the optimal path to the enemy headquarters. Unlike Breadth-First Search (BFS), which explores blindly in every direction, A* uses a heuristic via <em>f(n) = g(n) + h(n)</em>—combining the cost already marched (<em>g(n)</em>) with the estimated remaining distance (<em>h(n)</em>). By always exploring the lowest <em>f(n)</em> first, the agent skips irrelevant routes and finds the optimal path with far less computation.
+                    </p>
+                </div>
+
+<!-- Adversarial Search in Japanese Shogi -->
+                <div style="margin-bottom: 3rem;">
+                    <h3 style="color: #ffffff; margin-bottom: 1.2rem; font-size: 1.4rem; font-weight: 400;">Adversarial Search in Japanese Shogi</h3>
+    
+                    <p style="margin-bottom: 1rem;">
+                        Unlike static pathfinding, adversarial search handles environments where an opponent actively tries to beat the agent. In 2017, Ponanza defeated Japan’s reigning Meijin champion in Shogi—a game with a massive effective branching factor because captured pieces can be dropped back onto the board. Modeling itself as MAX and its opponent as MIN, Ponanza used Minimax with Alpha-Beta Pruning (skipping branches whenever &alpha; &ge; &beta;) alongside a heuristic evaluation function to estimate utility values without needing to search all the way to a terminal state.
+                    </p>
+    
+                    <p style="margin-bottom: 0; font-size: 0.95rem; color: #aaaaaa;">
+                        <strong>Reference:</strong> The Japan Times. (2017, June 29). "Shogi prodigy breathes new life into the game." The Japan Times. <a href="https://www.japantimes.co.jp/opinion/2017/06/29/editorials/shogi-prodigy-breathes-new-life-game/" target="_blank" rel="noopener noreferrer" style="color: #bb86fc; text-decoration: underline;">https://www.japantimes.co.jp/opinion/2017/06/29/editorials/shogi-prodigy-breathes-new-life-game/</a>
+                    </p>
+                </div>
+
             <p>Core AI algorithms model intelligent behavior by determining what environmental information an agent actually needs to reach a goal and what can be safely ignored. When modeling strategic troop movements in a historical war simulation—such as the massive battlefield maneuvers seen in the manga Kingdom—an AI commander uses the A* (A-star) search algorithm to find the optimal path to the enemy general's headquarters. Instead of using a Breadth-First Search (BFS) that blindly explores every possible adjacent valley and plain in all directions, A* utilizes a heuristic estimate to guide the army's march directly toward the target. It evaluates potential routes using the function f(n) = g(n) + h(n). The algorithm combines the actual cost already incurred, such as days marched or troop stamina depleted (g(n)), with the estimated remaining distance to the enemy camp (h(n)). By consistently exploring the lowest f(n) first, the AI avoids evaluating hundreds of irrelevant tactical maneuvers, ensuring an optimal attack route with a fraction of the computational power.</p>
         </section>
 
